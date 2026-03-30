@@ -116,6 +116,6 @@ BibTex entry:
   title = {{MLX}: Efficient and flexible machine learning on Apple silicon},
   url = {https://github.com/ml-explore},
   version = {0.0},
-  year = {2023},
+  year = {2026},
 }
 ```
